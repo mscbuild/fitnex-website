@@ -12,7 +12,7 @@ Fitnex is a modern fitness website designed to promote an active lifestyle and d
 - User-friendly navigation and structured content
 - Engaging layouts designed to improve user experience
 - Mobile-friendly design for different screen sizes
-- 
+ 
 # Project Goal
 
 The goal was to create a visually appealing and professional fitness platform that communicates the brand's identity, captures visitors' attention, and provides a smooth browsing experience across devices.
