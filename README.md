@@ -1,14 +1,22 @@
-# Fitnex — Gym Trainer
+# Fitnex – Modern Fitness & Gym Website
 
-React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
+# Project Overview
 
-- `pnpm dev`: development server; honors `PORT` (default 3000).
-- `pnpm build` / `pnpm start`: build and serve `dist/index.js` and `dist/public/`.
-- `pnpm db:migrate`: apply checked-in migrations. `pnpm db:push`: generate and apply new schema changes.
-- `pnpm check` / `pnpm test`: types and application tests.
+Fitnex is a modern fitness website designed to promote an active lifestyle and deliver an engaging digital experience for fitness enthusiasts. The project focuses on combining a bold visual identity, modern design, and user-friendly navigation to create an attractive online presence for a fitness brand.
 
-Start with the Webdev skill's default-template guide. Platform login, storage, payments and service contracts live in its shared references; read the relevant capability before extending its helper.
+# Key Features:
 
-`server/_core/publicConfig.ts` exposes only named public runtime values. Private keys stay server-side. The platform serves managed `/manus-storage/` assets; the application does not register a second proxy.
+- Modern, responsive website design
+- Clean and intuitive user interface (UI)
+- Fitness-focused branding and visual identity
+- User-friendly navigation and structured content
+- Engaging layouts designed to improve user experience
+- Mobile-friendly design for different screen sizes
+- 
+# Project Goal
 
-Platform configuration is readable and editable through `webdev.config`. Default settings are initial values, not enforced constraints. The agent may modify the files, commands and configuration or follow the flexible guide for another stack.
+The goal was to create a visually appealing and professional fitness platform that communicates the brand's identity, captures visitors' attention, and provides a smooth browsing experience across devices.
+
+# My Contribution
+
+Designed and developed the Fitnex website, focusing on modern aesthetics, usability, responsive layouts, and a consistent visual experience.
