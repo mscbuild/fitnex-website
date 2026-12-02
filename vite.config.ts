@@ -78,8 +78,8 @@ function vitePluginManusDebugCollector(): Plugin {
   return {
     name: "manus-debug-collector",
 
-    transformIndexHtml(html) {
-      if (process.env.NODE_ENV === "production") {
+    transformIndexHtml(html, ctx) {
+      if (!ctx.server || process.env.NODE_ENV === "production") {
         return html;
       }
       return {
