@@ -18,10 +18,7 @@ FitNex – Fitness & Gym Websit
 
 
 <p align="center">
-<img src="https://img.shields.io/badge/Project-FitNex-16A34A?style=for-the-badge" alt="FitNex"/>
-<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status"/>
-<img src="https://img.shields.io/badge/Responsive-Yes-blue?style=for-the-badge" alt="Responsive"/>
-<img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License"/>
+ 
 </p>
 <p align="center">
 <strong>Train. Perform. Evolve.</strong>
