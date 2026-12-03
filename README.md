@@ -55,30 +55,30 @@ Whether you're a beginner or an experienced athlete, FitNex represents a modern 
 - 🎨 Modern UI/UX – Clean layouts, engaging visuals, and intuitive navigation.
 - ⚡ Performance Focused – Designed with usability and fast-loading experiences in mind.
 
-№№ 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 **Frontend**
-TypeScript – Primary programming language
-JavaScript – Additional scripting
-React 19 – Component-based UI development
-Vite 7 – Frontend build tool
-Tailwind CSS 4 – Modern styling framework
-Radix UI – Accessible UI components
-Framer Motion – Animations and transitions
-React Query – Server-state management
-Lucide React – Icon library
+- TypeScript – Primary programming language
+- JavaScript – Additional scripting
+- React 19 – Component-based UI development
+- Vite 7 – Frontend build tool
+- Tailwind CSS 4 – Modern styling framework
+- Radix UI – Accessible UI components
+- Framer Motion – Animations and transitions
+- React Query – Server-state management
+- Lucide React – Icon library
 **Backend**
-Node.js – JavaScript runtime
-Express.js – Backend web framework
-tRPC – End-to-end typesafe APIs
+- Node.js – JavaScript runtime
+- Express.js – Backend web framework
+- tRPC – End-to-end typesafe APIs
 **Database**
-MySQL – Relational database
-Drizzle ORM – TypeScript ORM
-Development & Deployment
-pnpm – Package manager
-Vite – Development and build tooling
-Vercel – Website deployment
-Git & GitHub – Version control
+- MySQL – Relational database
+= Drizzle ORM – TypeScript ORM
+**Development & Deployment**
+- pnpm – Package manager
+- Vite – Development and build tooling
+- Vercel – Website deployment
+- Git & GitHub – Version control
  
 
 ```bash
@@ -121,7 +121,7 @@ cd fitnex-website
 
 3. Open the project
 
-Open index.html in your browser.
+Open [index.html](https://fitnex-website-nu.vercel.app/) in your browser.
 
 Alternatively, use the Live Server extension in Visual Studio Code for local development.
 
@@ -129,35 +129,29 @@ Alternatively, use the Live Server extension in Visual Studio Code for local dev
 
 FitNex focuses on a modern fitness-inspired visual identity:
 
-Bold typography and strong visual hierarchy.
-Clean and intuitive navigation.
-Fitness-focused imagery and content.
-Consistent colors and design elements.
-Mobile-first responsive layouts.
-User-friendly browsing experience.
+- Bold typography and strong visual hierarchy.
+- Clean and intuitive navigation.
+- Fitness-focused imagery and content.
+- Consistent colors and design elements.
+- Mobile-first responsive layouts.
+- User-friendly browsing experience.
 
 # 🌐 Live Demo
 
 Coming soon!
 
-Add your deployed website URL here when available.
-
-# 📸 Screenshots
-
-Add screenshots of your website to showcase its design and functionality.
-
-markdown
-![FitNex Homepage](assets/images/fitnex-preview.png)
+[Add your deployed website URL here when available.](https://fitnex-website-nu.vercel.app/)
 
 # 🔮 Future Improvements
-User registration and authentication.
-Online membership subscriptions.
-Workout tracking dashboard.
-Personalized fitness plans.
-Trainer booking functionality.
-Contact form integration.
-Blog and fitness resources.
-Backend and database integration.
+
+- User registration and authentication.
+- Online membership subscriptions.
+- Workout tracking dashboard.
+- Personalized fitness plans.
+- Trainer booking functionality.
+- Contact form integration.
+- Blog and fitness resources.
+- Backend and database integration.
 # 🤝 Contributing
 
 Contributions, suggestions, and improvements are welcome!
