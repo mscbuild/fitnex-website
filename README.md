@@ -3,7 +3,7 @@
 
 <div align="center">
  
-FitNex – Fitness & Gym Websit
+## FitNex – Fitness & Gym Websit
 
 </div>
 
@@ -17,7 +17,7 @@ FitNex – Fitness & Gym Websit
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 
-## The AI Agent continuously monitors business data and alerts teams with recommended actions.
+## FitNex – Elevate Your Fitness. Transform Your Lifestyle.
 
 **[Browse Online](https://mscbuild.github.io/fitnex-website/)** · **[Documentation](#documentation)** · **[License](#license)**
 
