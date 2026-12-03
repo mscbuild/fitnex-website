@@ -19,7 +19,7 @@
 
 ## FitNex – Elevate Your Fitness. Transform Your Lifestyle.
 
-**[Browse Online](https://mscbuild.github.io/fitnex-website/)** · **[Documentation](#documentation)** · **[License](#license)**
+**[Browse Online](https://fitnex-website-nu.vercel.app/)** · **[Documentation](#documentation)** · **[License](#license)**
 
 </div>
  
