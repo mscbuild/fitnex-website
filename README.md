@@ -135,26 +135,7 @@ Coming soon!
 - Contact form integration.
 - Blog and fitness resources.
 - Backend and database integration.
-# 🤝 Contributing
-
-Contributions, suggestions, and improvements are welcome!
-
-Fork this repository.
-Create a new branch:
-```bash
-git checkout -b feature/your-feature
-```
-
-Commit your changes:
-```bash
-git commit -m "Add: your feature"
-```
-
-Push your branch:
-```bash
-git push origin feature/your-feature
-```
-
+ 
 # 📄 License
 
 This project is distributed under the MIT License. See the LICENSE file for more information.
