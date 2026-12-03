@@ -9,11 +9,14 @@
 
 <div align="center">
  
- 
+[![Author](https://img.shields.io/badge/Author-Yuri%20Dev-blue.svg)](http://mscbuild.github.io/)
 ![](https://img.shields.io/github/languages/code-size/mscbuild/fitnex-website)
 ![License](https://img.shields.io/badge/Project-FitNex-16A34A?)
 ![License](https://img.shields.io/badge/Status-Active-success?)
 ![License](https://img.shields.io/badge/Responsive-Yes-blue?)
+![](https://komarev.com/ghpvc/?username=mscbuild) 
+![](https://img.shields.io/github/stars/mscbuild)
+![](https://img.shields.io/badge/Topic-Github-lighred)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 
