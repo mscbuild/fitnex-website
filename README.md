@@ -124,16 +124,6 @@ FitNex focuses on a modern fitness-inspired visual identity:
 
 [Live demo](https://fitnex-website-nu.vercel.app/)
 
-# 🔮 Future Improvements
-
-- User registration and authentication.
-- Online membership subscriptions.
-- Workout tracking dashboard.
-- Personalized fitness plans.
-- Trainer booking functionality.
-- Contact form integration.
-- Blog and fitness resources.
-- Backend and database integration.
  
 # 📄 License
 
