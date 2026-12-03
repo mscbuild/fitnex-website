@@ -57,18 +57,16 @@ Whether you're a beginner or an experienced athlete, FitNex represents a modern 
 
 # 🛠️ Tech Stack
 
-The project uses modern web development technologies.
+- Technology	Purpose
+- TypeScript (93.1%)	Main programming language
+- JavaScript (6.6%)	Additional scripting and functionality
+- React	UI development (if used)
+- Next.js	Application framework (if used)
+- Tailwind CSS	Styling (if used)
+- HTML5	Website structure
+- CSS3	Styling and responsive layouts
+ 
 
-Technology	Purpose
-HTML5	Website structure
-CSS3	Styling and layouts
-JavaScript	Interactive functionality
-Bootstrap / Tailwind CSS	Responsive UI (if implemented)
-Font Awesome	Icons
-Google Fonts	Typography
-Swiper.js	Interactive sliders (if implemented)
-Git	Version control
-GitHub	Source code hosting
 ```bash
 📂 Project Structure
 text
