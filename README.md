@@ -1,5 +1,11 @@
-🏋️ FitNex – Fitness & Gym Website
+# 🏋️ FitNex – Fitness & Gym Website
 
+<p align="center">
+<img src="https://img.shields.io/badge/Project-FitNex-16A34A?style=for-the-badge" alt="FitNex"/>
+<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status"/>
+<img src="https://img.shields.io/badge/Responsive-Yes-blue?style=for-the-badge" alt="Responsive"/>
+<img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License"/>
+</p>
 <p align="center">
 <strong>Train. Perform. Evolve.</strong>
 </p>
@@ -8,14 +14,8 @@
 A modern, responsive fitness website designed to inspire healthier lifestyles, showcase fitness programs, and deliver an engaging gym experience.
 </p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/Project-FitNex-16A34A?style=for-the-badge" alt="FitNex"/>
-<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status"/>
-<img src="https://img.shields.io/badge/Responsive-Yes-blue?style=for-the-badge" alt="Responsive"/>
-<img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge" alt="License"/>
-</p>
-
-📌 About the Project
+ 
+# 📌 About the Project
 
 FitNex is a modern fitness and gym website built to provide an attractive digital experience for fitness enthusiasts, athletes, and individuals looking to improve their health and lifestyle.
 
@@ -23,7 +23,7 @@ The platform focuses on clean design, intuitive navigation, responsive layouts, 
 
 Whether you're a beginner or an experienced athlete, FitNex represents a modern approach to fitness and wellness.
 
-✨ Features
+# ✨ Features
 🏋️ Modern Homepage – Attractive landing page with professional fitness branding.
 💪 Workout Programs – Showcase different training programs and fitness activities.
 👨‍🏫 Personal Training – Highlight professional trainers and coaching services.
@@ -46,6 +46,7 @@ Google Fonts	Typography
 Swiper.js	Interactive sliders (if implemented)
 Git	Version control
 GitHub	Source code hosting
+```bash
 📂 Project Structure
 text
 fitnex-website/
@@ -64,21 +65,24 @@ fitnex-website/
 ├── index.html
 ├── README.md
 └── LICENSE
+```
 
 
 The structure above is a suggested layout and can be adjusted to match the actual repository.
 
-🚀 Getting Started
+# 🚀 Getting Started
 
 Follow these steps to run the project locally.
 
 1. Clone the repository
-bash
+```bash
 git clone https://github.com/mscbuild/fitnex-website.git
+```
 
 2. Navigate to the project directory
-bash
+```bash
 cd fitnex-website
+```
 
 3. Open the project
 
@@ -86,7 +90,7 @@ Open index.html in your browser.
 
 Alternatively, use the Live Server extension in Visual Studio Code for local development.
 
-🎨 Design Philosophy
+# 🎨 Design Philosophy
 
 FitNex focuses on a modern fitness-inspired visual identity:
 
@@ -96,20 +100,21 @@ Fitness-focused imagery and content.
 Consistent colors and design elements.
 Mobile-first responsive layouts.
 User-friendly browsing experience.
-🌐 Live Demo
+
+# 🌐 Live Demo
 
 Coming soon!
 
 Add your deployed website URL here when available.
 
-📸 Screenshots
+# 📸 Screenshots
 
 Add screenshots of your website to showcase its design and functionality.
 
 markdown
 ![FitNex Homepage](assets/images/fitnex-preview.png)
 
-🔮 Future Improvements
+# 🔮 Future Improvements
 User registration and authentication.
 Online membership subscriptions.
 Workout tracking dashboard.
@@ -118,29 +123,31 @@ Trainer booking functionality.
 Contact form integration.
 Blog and fitness resources.
 Backend and database integration.
-🤝 Contributing
+# 🤝 Contributing
 
 Contributions, suggestions, and improvements are welcome!
 
 Fork this repository.
 Create a new branch:
-bash
+```bash
 git checkout -b feature/your-feature
+```
 
 Commit your changes:
-bash
+```bash
 git commit -m "Add: your feature"
+```
 
 Push your branch:
-bash
+```bash
 git push origin feature/your-feature
+```
 
-Open a Pull Request.
-📄 License
+# 📄 License
 
 This project is distributed under the MIT License. See the LICENSE file for more information.
 
-👨‍💻 Author
+# 👨‍💻 Author
 
 MSCBUILD
 
