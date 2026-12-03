@@ -123,7 +123,7 @@ FitNex focuses on a modern fitness-inspired visual identity:
 
 Coming soon!
 
-[Add your deployed website URL here when available.](https://fitnex-website-nu.vercel.app/)
+[Live demo](https://fitnex-website-nu.vercel.app/)
 
 # 🔮 Future Improvements
 
