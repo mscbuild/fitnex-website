@@ -55,16 +55,30 @@ Whether you're a beginner or an experienced athlete, FitNex represents a modern 
 - 🎨 Modern UI/UX – Clean layouts, engaging visuals, and intuitive navigation.
 - ⚡ Performance Focused – Designed with usability and fast-loading experiences in mind.
 
-# 🛠️ Tech Stack
+№№ 🛠️ Tech Stack
 
-- Technology	Purpose
-- TypeScript (93.1%)	Main programming language
-- JavaScript (6.6%)	Additional scripting and functionality
-- React	UI development (if used)
-- Next.js	Application framework (if used)
-- Tailwind CSS	Styling (if used)
-- HTML5	Website structure
-- CSS3	Styling and responsive layouts
+**Frontend**
+TypeScript – Primary programming language
+JavaScript – Additional scripting
+React 19 – Component-based UI development
+Vite 7 – Frontend build tool
+Tailwind CSS 4 – Modern styling framework
+Radix UI – Accessible UI components
+Framer Motion – Animations and transitions
+React Query – Server-state management
+Lucide React – Icon library
+**Backend**
+Node.js – JavaScript runtime
+Express.js – Backend web framework
+tRPC – End-to-end typesafe APIs
+**Database**
+MySQL – Relational database
+Drizzle ORM – TypeScript ORM
+Development & Deployment
+pnpm – Package manager
+Vite – Development and build tooling
+Vercel – Website deployment
+Git & GitHub – Version control
  
 
 ```bash
