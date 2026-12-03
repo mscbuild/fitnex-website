@@ -1,4 +1,21 @@
-# 🏋️ FitNex – Fitness & Gym Website
+[repo]: https://github.com/mscbuild/fitnex-website/
+[demo]: https://mscbuild.github.io/fitnex-website/
+
+<div align="center">
+ 
+FitNex – Fitness & Gym Websit
+
+</div>
+
+<div align="center">
+ 
+ 
+![](https://img.shields.io/github/languages/code-size/mscbuild/fitnex-website)
+![License](https://img.shields.io/badge/Project-FitNex-16A34A?)
+![License](https://img.shields.io/badge/Status-Active-success?)
+![License](https://img.shields.io/badge/Responsive-Yes-blue?)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
 
 <p align="center">
 <img src="https://img.shields.io/badge/Project-FitNex-16A34A?style=for-the-badge" alt="FitNex"/>
