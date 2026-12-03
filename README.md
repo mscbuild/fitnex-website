@@ -46,14 +46,14 @@ Whether you're a beginner or an experienced athlete, FitNex represents a modern 
 
 # ✨ Features
 
-🏋️ Modern Homepage – Attractive landing page with professional fitness branding.
-💪 Workout Programs – Showcase different training programs and fitness activities.
-👨‍🏫 Personal Training – Highlight professional trainers and coaching services.
-🎯 Fitness Services – Present gym facilities, training options, and wellness services.
-💳 Membership Plans – Display membership packages and pricing.
-📱 Responsive Design – Optimized for desktop, tablet, and mobile devices.
-🎨 Modern UI/UX – Clean layouts, engaging visuals, and intuitive navigation.
-⚡ Performance Focused – Designed with usability and fast-loading experiences in mind.
+- 🏋️ Modern Homepage – Attractive landing page with professional fitness branding.
+- 💪 Workout Programs – Showcase different training programs and fitness activities.
+- 👨‍🏫 Personal Training – Highlight professional trainers and coaching services.
+- 🎯 Fitness Services – Present gym facilities, training options, and wellness services.
+- 💳 Membership Plans – Display membership packages and pricing.
+- 📱 Responsive Design – Optimized for desktop, tablet, and mobile devices.
+- 🎨 Modern UI/UX – Clean layouts, engaging visuals, and intuitive navigation.
+- ⚡ Performance Focused – Designed with usability and fast-loading experiences in mind.
 
 # 🛠️ Tech Stack
 
