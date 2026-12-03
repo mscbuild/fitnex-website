@@ -89,8 +89,6 @@ Whether you're a beginner or an experienced athlete, FitNex represents a modern 
 - Vercel – Website deployment
 - Git & GitHub – Version control
  
-The structure above is a suggested layout and can be adjusted to match the actual repository.
-
 # 🚀 Getting Started
 
 Follow these steps to run the project locally.
