@@ -107,7 +107,7 @@ cd fitnex-website
 
 3. Open the project
 
-Open [index.html](https://fitnex-website-nu.vercel.app/) in your browser.
+Open [web.app](https://fitnex-website-nu.vercel.app/) in your browser.
 
 Alternatively, use the Live Server extension in Visual Studio Code for local development.
 
