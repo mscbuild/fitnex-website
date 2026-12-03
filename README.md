@@ -17,6 +17,13 @@ FitNex – Fitness & Gym Websit
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 
+## The AI Agent continuously monitors business data and alerts teams with recommended actions.
+
+**[Browse Online](https://mscbuild.github.io/fitnex-website/)** · **[Documentation](#documentation)** · **[License](#license)**
+
+</div>
+ 
+
 <p align="center">
  
 </p>
