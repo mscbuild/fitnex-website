@@ -67,14 +67,20 @@ Whether you're a beginner or an experienced athlete, FitNex represents a modern 
 - Framer Motion – Animations and transitions
 - React Query – Server-state management
 - Lucide React – Icon library
+  
 **Backend**
+
 - Node.js – JavaScript runtime
 - Express.js – Backend web framework
 - tRPC – End-to-end typesafe APIs
+
 **Database**
+  
 - MySQL – Relational database
 = Drizzle ORM – TypeScript ORM
+
 **Development & Deployment**
+
 - pnpm – Package manager
 - Vite – Development and build tooling
 - Vercel – Website deployment
