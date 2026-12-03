@@ -124,8 +124,6 @@ FitNex focuses on a modern fitness-inspired visual identity:
 
 # 🌐 Live Demo
 
-Coming soon!
-
 [Live demo](https://fitnex-website-nu.vercel.app/)
 
 # 🔮 Future Improvements
